@@ -1,0 +1,1 @@
+The minimum viable project for our first version is a game that includes at least one breeding pair with each native frog and breeded frogs that allow you to get both an extra civilization assessment and access to the next island, which represents the end of the demo version. A full demo should have the 15 listed frogs and their abilities available. 
