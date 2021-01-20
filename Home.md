@@ -11,3 +11,5 @@
 * [[LEVEL DESIGN]]
 * [[MINIMUM VIABLE PRODUCT]]
 * [[WISH LIST]]
+* Dev Metting Logs 
+**[[Jan. 20th Meeting]]
