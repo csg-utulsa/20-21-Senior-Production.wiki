@@ -12,4 +12,5 @@
 * [[MINIMUM VIABLE PRODUCT]]
 * [[WISH LIST]]
 ### Dev Metting Logs 
-*[[Jan. 20th Meeting]]
+* [[Jan. 20th Meeting]]
+* [[Jan. 25th Meeting]]
