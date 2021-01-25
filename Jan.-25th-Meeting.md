@@ -1,4 +1,4 @@
-# Spring 1 
+# Sprint 1 
 ## Frog Cycle
 *Find the first frog
 *Play mini rhythm game 
