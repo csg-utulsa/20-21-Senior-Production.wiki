@@ -1,5 +1,6 @@
-List of classes and description 
+List of classes and description Submitted. Find all the common ones that are necessary. Define what they will do and what they will be actually NAMED.
 
+***
 *  GameController: Handles the high-level control of the game such as player interaction with menus and transitioning between levels
 
 * Frog Class: Holds functions and data for each individual frog that can be modified based on where they are located in the game world.
