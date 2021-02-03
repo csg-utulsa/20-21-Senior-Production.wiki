@@ -3,7 +3,7 @@ This document will contain outlines with quick one sentence descriptions of clas
 ## SceneHandler
 Wrapper over Unity's SceneManager to allow easy transitions
 * Variables
-* Areas
+* * Areas
 Enum of our valid areas the player can enter to be loaded
 * Methods
 * * LoadArea
