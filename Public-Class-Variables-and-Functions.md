@@ -46,3 +46,10 @@ Pulls up the UI for the Pause Menu
 * * PlaySoundCustom
 Is passed an audio source to play specific sounds
 
+## RhythmController
+* Methods
+* * StartRhythmGame
+Takes a Frog as input to begin a rhythm game
+* * StopRhythmGame
+Stops an in progress rhythm game 
+
