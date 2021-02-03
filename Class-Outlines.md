@@ -1,1 +1,0 @@
-This document will contain outlines with quick one sentence descriptions of classes and their functions
