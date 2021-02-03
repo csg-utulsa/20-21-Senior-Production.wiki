@@ -37,16 +37,21 @@ List of available tools, upgrades, etc. the player has available for interaction
 List of items the player has
 
 ## UIController
+Master Controller for the game UI
 * Methods
 * * Pause
 Pulls up the UI for the Pause Menu
 
 ## AudioController
+Plays sounds on request
 * Methods
+* * PlaySound
+Is passed a string to play specific sounds from the generic Source
 * * PlaySoundCustom
-Is passed an audio source to play specific sounds
+Is passed an audio source to play sounds from another location
 
 ## RhythmController
+Runs the rhythm games, publicly allowing starts and stops
 * Methods
 * * StartRhythmGame
 Takes a Frog as input to begin a rhythm game
