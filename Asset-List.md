@@ -11,3 +11,4 @@
 | Tongue (left)  | `Tongue_0.png`  | Main Menu  | ...  |
 | Tongue (center) | `Tongue_1.png`  | Main Menu  | ...  |
 | Tongue (right)  | `Tongue_2.png`  | Main Menu | ...  |
+| Flute  | `Flute.png`  | Rhythm Game | ...  |
