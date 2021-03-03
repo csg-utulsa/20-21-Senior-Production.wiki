@@ -3,11 +3,11 @@
 |   Sprite      |   File Name   |   Location    |  Description  |
 | ------------- | ------------- | ------------- | ------------- |
 | Fly Button(s) | `Fly.png`  | Main Menu  | ...  |
-| Lily Pad Inventory | Content Cell  | HUD  | ...  |
-| Inventory Lotus  | Content Cell  | HUD  | ...  |
-| Inventory Lotus Loaded  | Content Cell  | HUD  | ...  |
-| Lily Pad Pause Screen | Content Cell  | In-Game  | ...  |
-| Pond Illustration  | Content Cell  | Load Screen  | ...  |
-| Tongue (left)  | Content Cell  | Main Menu  | ...  |
-| Tongue (center) | Content Cell  | Main Menu  | ...  |
-| Tongue (right)  | Content Cell  | Main Menu | ...  |
+| Lily Pad Inventory | `Inventory_0.png` | HUD  | ...  |
+| Inventory Lotus  | `Inventory_1.png`  | HUD  | ...  |
+| Inventory Lotus Loaded  | `Inventory_2.png`  | HUD  | ...  |
+| Lily Pad Pause Screen | `Pause.png`  | In-Game  | ...  |
+| Pond Illustration  | `PondScene.png`  | Load Screen  | ...  |
+| Tongue (left)  | `Tongue_0.png`  | Main Menu  | ...  |
+| Tongue (center) | `Tongue_1.png`  | Main Menu  | ...  |
+| Tongue (right)  | `Tongue_2.png`  | Main Menu | ...  |
