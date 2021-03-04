@@ -3,8 +3,8 @@
 |   Sprite      |   File Name   |   Location    |  Description  |  Completed  | Date |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Fly Button(s) | `Fly.png`  | Main Menu  | ...  |...  |...  |
-| Lily Pad Inventory | `Inventory_0.png` | HUD  | ...  |...  |...  |
-| Inventory Lotus  | `Inventory_1.png`  | HUD  | ...  |...  |...  |
+| Lily Pad Inventory | `Inventory_0.png` | HUD  | ...  |X  |2/10/21 |
+| Inventory Lotus  | `Inventory_1.png`  | HUD  | ...  |X  |2/10/21  |
 | Inventory Lotus Loaded  | `Inventory_2.png`  | HUD  | ...  |...  |...  |
 | Lily Pad Pause Screen | `Pause.png`  | In-Game  | ...  |...  |...  |
 | Pond Illustration  | `PondScene.png`  | Load Screen  | ...  |...  |...  |
