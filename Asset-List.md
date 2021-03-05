@@ -7,7 +7,7 @@
 | Inventory Lotus  | `Inventory_1.png`  | HUD  | Items collected will be stored on lotuses  |X  |2/10/21  |
 | Lily Pad Pause Screen | `Pause.png`  | In-Game  | Pause screen  |X |3/4/21|
 | Pond Illustration  | `PondScene.png`  | Load Screen  | This will be the loading screen between levels, environments, etc |...  |...  |
-| Tongue (left)  | `Tongue_0.png`  | Main Menu  | ...  |...  |...  |
-| Tongue (center) | `Tongue_1.png`  | Main Menu  | ...  |...  |...  |
-| Tongue (right)  | `Tongue_2.png`  | Main Menu | ...  |...  |...  |
+| Tongue (left)  | `Tongue_0.png`  | Main Menu  | May be able to rotate tongue.png to dif angles  |?  | |
+| Tongue (center) | `Tongue_1.png`  | Main Menu  | Spawns from center frog to catch flies (buttons)  |X  |3/5/21  |
+| Tongue (right)  | `Tongue_2.png`  | Main Menu | May be able to rotate tongue.png to dif angles  |?  |  |
 | Flute  | `Flute.png`  | Rhythm Game | The UI flute for the Rhythm game  |X  |3/4/21  |
