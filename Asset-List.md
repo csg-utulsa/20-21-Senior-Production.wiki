@@ -2,12 +2,12 @@
 
 |   Sprite      |   File Name   |   Location    |  Description  |  Completed  | Date |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Fly Button(s) | `Fly.png`  | Main Menu  | ...  |X  |3/4/21 |
-| Lily Pad Inventory | `Inventory_0.png` | HUD  | ...  |X  |2/10/21 |
-| Inventory Lotus  | `Inventory_1.png`  | HUD  | ...  |X  |2/10/21  |
-| Lily Pad Pause Screen | `Pause.png`  | In-Game  | ...  |X |3/4/21|
-| Pond Illustration  | `PondScene.png`  | Load Screen  | ...  |...  |...  |
+| Fly Button(s) | `Fly.png`  | Main Menu  | This sprite is the buttons on the main menu |X  |3/4/21 |
+| Lily Pad Inventory | `Inventory_0.png` | HUD  | This is the inventory in the HUD  |X  |2/10/21 |
+| Inventory Lotus  | `Inventory_1.png`  | HUD  | Items collected will be stored on lotuses  |X  |2/10/21  |
+| Lily Pad Pause Screen | `Pause.png`  | In-Game  | Pause screen  |X |3/4/21|
+| Pond Illustration  | `PondScene.png`  | Load Screen  | This will be the loading screen between levels, environments, etc |...  |...  |
 | Tongue (left)  | `Tongue_0.png`  | Main Menu  | ...  |...  |...  |
 | Tongue (center) | `Tongue_1.png`  | Main Menu  | ...  |...  |...  |
 | Tongue (right)  | `Tongue_2.png`  | Main Menu | ...  |...  |...  |
-| Flute  | `Flute.png`  | Rhythm Game | ...  |X  |3/4/21  |
+| Flute  | `Flute.png`  | Rhythm Game | The UI flute for the Rhythm game  |X  |3/4/21  |
