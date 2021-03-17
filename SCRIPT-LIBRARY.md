@@ -20,6 +20,7 @@ Description:
 
 
 
+
 Name: EquippedItemScript
 
 Author: Seamus McFarland
