@@ -1,6 +1,9 @@
 This game doesn’t have an enemy system, but there are 15 frog species planned for the first version of the game. They come in two categories, those that can be found native on the island, and those that can be developed by breeding.
 # Frog Species 
 
+## Frog Item Matrix
+![Frog Matrix](https://github.com/csg-utulsa/Froglet-Islet/blob/main/doc-imgs/frog-item-matrix.jpg)
+
 ## Native Frogs:
 * Heirloom Tomato Frog
 * Based on: Tomato Frog
