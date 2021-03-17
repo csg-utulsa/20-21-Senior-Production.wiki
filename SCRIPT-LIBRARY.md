@@ -1,6 +1,6 @@
-Name of Script 
-Author 
-Description 
+* Name of Script 
+* Author 
+* Description 
 
 
 ***
