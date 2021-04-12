@@ -1,4 +1,4 @@
-##UV Maps for Frog Pals
+## UV Maps for Frog Pals
 |   Frog      |   File Name   |  Who's designing it? |  Completed  | Date |
 | ------------- | ------------- | ------------- | ------------- | -------------|
 | Tomato | `frog-uv-tomato.png`  | Cheyanne | - |-|
