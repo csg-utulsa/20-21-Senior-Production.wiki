@@ -1,12 +1,12 @@
 ## UV Maps for Frog Pals
 |   Frog      |   File Name   |  Who's designing it? |  Completed  | Date |
 | ------------- | ------------- | ------------- | ------------- | -------------|
-| Tomato | `frog-uv-tomato.png`  | Cheyanne | - |-|
-| Flower | `frog-uv-flower.png`  | Cheyanne | - |-|
-| Storm | `frog-uv-storm.png`  | Cheyanne | - |-|
-| Bubble | `frog-uv-bubble.png`  | Bali | - |-|
-| Slime | `frog-uv-slime.png`  | Bali | - |-|
-| Ceramic | `frog-uv-ceramic.png`  | Bali | - |-|
+| Tomato | `frog-uv-tomato.jpg`  | Cheyanne | - |-|
+| Flower | `frog-uv-flower.jpg`  | Cheyanne | - |-|
+| Storm | `frog-uv-storm.jpg`  | Cheyanne | - |-|
+| Bubble | `frog-uv-bubble.jpg`  | Bali | - |-|
+| Slime | `frog-uv-slime.jpg`  | Bali | - |-|
+| Ceramic | `frog-uv-ceramic.jpg`  | Bali | - |-|
 
 
 
