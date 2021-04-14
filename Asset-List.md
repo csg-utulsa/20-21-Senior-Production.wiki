@@ -23,3 +23,18 @@
 | Tongue (center) | `Tongue_1.png`  | Main Menu  | Spawns from center frog to catch flies (buttons)  |X  |3/5/21  |
 | Tongue (right)  | `Tongue_2.png`  | Main Menu | May be able to rotate tongue.png to dif angles  |?  |  |
 | Flute  | `Flute.png`  | Rhythm Game | The UI flute for the Rhythm game  |X  |3/4/21  |
+
+## credits
+|   Assets      |   File Name   |  source |
+| ------------- | ------------- | ------------- | 
+| Lava Shader | `FlowLava`  | https://assetstore.unity.com/packages/vfx/shaders/fx-lava-shader-pro-63904 |
+| Lava particle effect | `LavaSplashPrefab`  | https://assetstore.unity.com/packages/vfx/shaders/fx-lava-shader-pro-63904 |
+| Lava steam particle effect | `SteamPrefab`  | https://assetstore.unity.com/packages/vfx/shaders/fx-lava-shader-pro-63904 |
+| Audio | `LavaLoop`  | https://assetstore.unity.com/packages/vfx/shaders/fx-lava-shader-pro-63904 |
+| Audio | `Frog ribbit`  | https://sc.chinaz.com/yinxiao/160609553372.htm |
+| Audio | `Warning`  | https://sc.chinaz.com/yinxiao/200104535081.htm |
+| Audio | `Click`  | www.kenney.nl |
+| Audio | `Collect`  | www.kenney.nl |
+| Audio | `Use`  | www.kenney.nl |
+| Audio | `stoneDrag`  | www.kenney.nl |
+| Audio | `Fire Loop`  | https://assetstore.unity.com/packages/audio/sound-fx/nature-sound-fx-180413 |
