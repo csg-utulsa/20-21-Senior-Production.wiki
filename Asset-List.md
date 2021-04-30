@@ -7,6 +7,11 @@
 | Bubble | `frog-uv-bubble.jpg`  | Bali | - |-|
 | Slime | `frog-uv-slime.jpg`  | Bali | - |-|
 | Ceramic | `frog-uv-ceramic.jpg`  | Bali | - |-|
+|turf frog | `frog-uv-turf.jpg`|Cheyanne|-|-|
+|flying frog |`frog-uv-flying.jpg`|Cheyanne|-|-|
+|giant frog |`frog-uv-giant.jpg`|Cheyanne|-|-|
+|siren frog |`frog-uv-siren.jpg`|Cheyanne|-|-|
+|player |`player-uv.jpg`|Cheyanne|-|-|
 
 
 
