@@ -4,6 +4,9 @@ This game doesn’t have an enemy system, but there are 15 frog species planned 
 ## Frog Item Matrix
 ![Frog Matrix](https://github.com/csg-utulsa/Froglet-Islet/blob/main/doc-imgs/frog-item-matrix.jpg)
 
+## Frog Habitat Map
+![Frog Matrix](https://github.com/csg-utulsa/Froglet-Islet/blob/main/doc-imgs/map.png)
+
 ## Native Frogs:
 * Heirloom Tomato Frog
 * Based on: Tomato Frog
