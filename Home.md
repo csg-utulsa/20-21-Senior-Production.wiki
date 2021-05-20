@@ -1,4 +1,4 @@
-![Frog Matrix](https://github.com/csg-utulsa/Froglet-Islet/blob/main/doc-imgs/FrogletIslet.jpg)
+![Frog Matrix](https://github.com/csg-utulsa/Froglet-Islet/blob/main/doc-imgs/Frog letIslet.jpg)
 # TABLE OF CONTENTS
 * [[FROGLET ISLET]]
 * [[OVERVIEW]]
